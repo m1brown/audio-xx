@@ -2,6 +2,7 @@
 
 | Date | Today's focus | Link |
 |---|---|---|
+| 2026-12-09 | A7: ConfidenceLevel type (seventy-fifth brief) | [2026-12-09.md](./2026-12-09.md) |
 | 2026-12-08 | A7: ConfidenceLevel type (seventy-fourth brief) | [2026-12-08.md](./2026-12-08.md) |
 | 2026-12-07 | A7: ConfidenceLevel type (seventy-third brief) | [2026-12-07.md](./2026-12-07.md) |
 | 2026-12-04 | A7: ConfidenceLevel type (seventy-second brief) | [2026-12-04.md](./2026-12-04.md) |
